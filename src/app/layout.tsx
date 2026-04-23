@@ -97,7 +97,13 @@ export default async function RootLayout({
       <body className={`${helveticaNeue.className} antialiased bg-primary`}>
         <Navbar />
         <ReduxProvider preloadedState={{ auth: { token } }}>
-          <div className="mx-auto max-w-[1285px] min-[1400px]:max-w-[76%]">{children}</div>
+        <div className="mx-auto max-w-[1285px] min-[1400px]:max-w-[76%] min-[1700px]:max-w-[72%]  min-[1888px]:max-w-[70%] min-[2000px]:max-w-[65%] min-[2200px]:max-w-[59%] min-[2350px]:max-w-[54%] min-[2500px]:max-w-[52%]">
+  {children}
+</div>  
+{/* <div className="mx-auto max-w-[1285px] min-[1600px]:max-w-[70%] min-[2200px]:max-w-[58%] min-[2500px]:max-w-[50%]">
+  {children}
+</div> */}
+          {/* <div className="mx-auto max-w-[1285px] min-[1400px]:max-w-[76%]">{children}</div> */}
           <ToastContainer
             position="top-right"
             autoClose={3000}

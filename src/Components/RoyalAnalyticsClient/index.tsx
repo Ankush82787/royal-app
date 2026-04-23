@@ -171,14 +171,17 @@ function RoyalAnalyticsClient({
 
       <div className="px-4 sm:px-6 lg:px-8 py-4 space-y-0 lg:space-y-6">
         {/* Notification Center */}
-        <div className="border-b-2 border-white pb-6">
-          <div className="px-4 sm:px-6 lg:px-8 border-b-2 border-white"></div>
+        <div className="border-b-2 min-[1600px]:border-b-[3px] mb-0 lg:mb-2 border-white pb-6">
+          <div className="px-4 sm:px-6 lg:px-8 border-b-2 min-[1600px]:border-b-[3px] border-white"></div>
 
           <p className="text-lg lg:text-[38px] font-semibold mb-2 pt-2 flex items-baseline">
             Notification Center
           </p>
-          <div className="border-b-2 border-white pb-0 lg:pb-2"></div>
-
+          {/* <div className="border-b-2 xl:border-b-[3px]  border-white pb-0 lg:pb-2"> */}
+          {/* <div className="border-b-2 min-[1600px]:border-b-[3px] border-white pb-0 lg:pb-2">
+          </div> */}
+<div className="border-b-2 min-[1600px]:border-b-[3px] border-white pb-0 lg:pb-2">
+</div>
           <div className="space-y-3 pt-4 ">
             {latestNotifications &&
               latestNotifications
@@ -244,10 +247,10 @@ function RoyalAnalyticsClient({
 
         {/* Analytics */}
         <div className="pb-6">
-        <h2 className="text-lg lg:text-[38px] font-semibold mb-0 mt-2 lg:mt-0 lg:mb-4 flex items-center">
+        <h2 className="text-lg lg:text-[38px] font-semibold mb-0 mt-2 lg:mt-0 flex items-center">
             Analytics
           </h2>
-          <div className="px-4 sm:px-6 lg:px-8 border-b-2 border-white pb-2"></div>
+          <div className="px-4 sm:px-6 lg:px-8 border-b-2 min-[1600px]:border-b-[3px] border-white pb-2"></div>
 
           <div className="space-y-6 mb-6 mt-6">
             <div className="text-lg lg:text-[31px]">
@@ -496,8 +499,10 @@ function RoyalAnalyticsClient({
         </div>
       </div>
 
-      <ForWordButton title="Go to view Royalties" url="view-royalities" />
-
+      {/* <ForWordButton title="Go to view Royalties" url="view-royalities" /> */}
+      <div className="block xl:hidden">
+  <ForWordButton title="Go to view Royalties" url="view-royalities" />
+</div>
       <ErrorPopup
         isOpen={isErrorModalOpen}
         onClose={() => {

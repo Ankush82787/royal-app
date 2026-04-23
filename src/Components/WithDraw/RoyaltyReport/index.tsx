@@ -258,9 +258,10 @@ export default function RoyaltyReport({
             })}
           </span>
         </div>
-        <div className="hidden sm:flex grid sm:grid-cols-12 gap-4 border-b-2 border-white mb-4"></div>
+        <div className="hidden sm:flex grid sm:grid-cols-12 mb-0 xl:mb-6 gap-4 border-b-2 border-white mb-4"></div>
 
-        <div className="h-[50vh] flex flex-col lg:flex-row gap-5">
+        {/* <div className="h-[50vh] flex flex-col lg:flex-row gap-5"> */}
+        <div className="h-[50vh] min-[1600px]:h-[80vh] flex flex-col lg:flex-row gap-5">
           <LeftPanel
             expandedSections={expandedSections}
             expandedProducts={expandedProducts}

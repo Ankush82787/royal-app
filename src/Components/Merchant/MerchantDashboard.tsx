@@ -283,6 +283,26 @@ function MerchantDashboard({ user }: { user: User }) {
               priority
             />
           </div>
+     {/* <div className="hidden lg:block">
+  <Image
+    src={PhoneMockup}
+    alt="Phone Mockup"
+    width={710}
+    // height={1200}
+    priority
+    className="rounded-xl "
+  />
+</div>  */}
+{/* <div className="hidden lg:block">
+  <Image
+    src={PhoneMockup}
+    alt="Phone Mockup"
+    width={1200}
+    height={1200}
+    priority
+    className="rounded-xl w-[850px] xl:w-[950px] 2xl:w-[1100px] h-auto object-contain"
+  />
+</div> */}
         </main>
       </div>
     </>

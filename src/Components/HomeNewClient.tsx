@@ -10,7 +10,7 @@ import { toast } from "react-toastify";
 import CustomToast from "@/Components/Common/CustomToast";
 import royallogo from "../../public/Royal Logo-creme.png";
 
-import PhoneMockup from "../../public/royal iphone mockup-v5.png";
+import PhoneMockup from "../../public/royal iphone mockup-v4.png";
 import Rolebased from "@/Components/Auth/RoleBased";
 
 export default function HomeNewClient() {
@@ -525,6 +525,24 @@ export default function HomeNewClient() {
             priority
           />
         </div>
+        {/* <div className="hidden lg:block">
+  <Image
+    src={PhoneMockup}
+    alt="Phone Mockup"
+    width={710}
+    height={1200}
+    priority
+    className="
+      rounded-xl
+      h-auto
+      object-contain
+      xl:w-[850px]
+      2xl:w-[950px]
+      min-[1700px]:w-[1100px]
+    "
+  />
+</div>
+         */}
       </div>
     </div>
   );
